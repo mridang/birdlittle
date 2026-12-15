@@ -1,0 +1,19 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPoints": [
+    "src/app.module.ts",
+    "src/home/home.controller.ts",
+    "src/services/**/*.ts",
+    "src/utils/**/*.ts"
+  ],
+  "exclude": ["**/*.d.ts", "**/*.spec.ts", "**/*.test.ts"],
+  "tsconfig": "tsconfig.json",
+  "out": "build/docs",
+  "skipErrorChecking": true,
+  "sourceLinkTemplate": "https://github.com/mridang/birdlittle/blob/{gitRevision}/{path}#L{line}",
+  "readme": "none",
+  "excludePrivate": true,
+  "excludeInternal": true,
+  "excludeExternals": true,
+  "logLevel": "Warn"
+}
