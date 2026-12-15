@@ -12,7 +12,7 @@ import AdmZip from 'adm-zip';
  * @example
  * const manifest = getZipFile(zipBytes, 'manifest.json');
  */
-export function getZipFile(buffer: Buffer, fileName: string): string {
+export function getZipFile(buffer: Buffer, fileName: number): string {
   const zipEntry = new AdmZip(buffer).getEntry(fileName);
   if (zipEntry) {
     return zipEntry.getData().toString('utf8');

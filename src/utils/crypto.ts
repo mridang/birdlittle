@@ -11,6 +11,6 @@ import crypto from 'node:crypto';
  * @example
  * hmacSha256('secret', 'payload'); // a 64-character hexadecimal string
  */
-export function hmacSha256(key: string, input: string): string {
-  return crypto.createHmac('sha256', key).update(input).digest('hex');
+export function hmacSha256(key: string, input: string): Buffer {
+  return crypto.createHmac('sha256', key).update(input).digest();
 }

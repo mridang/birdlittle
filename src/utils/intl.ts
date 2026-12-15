@@ -163,17 +163,6 @@ export function listAnd(items: readonly string[]): string {
   return andList.format(items);
 }
 
-/**
- * Joins a list of items into one phrase with "or" before the last item.
- * @param items - The items to join, in order.
- * @returns The items joined with commas and a final "or", such as "a, b or c".
- * @example
- * listOr(['tea', 'coffee']); // 'tea or coffee'
- */
-export function listOr(items: readonly string[]): string {
-  return orList.format(items);
-}
-
 /** A rating or score, always with one decimal place: "8.0", "7.4". */
 const ratings = new Intl.NumberFormat(LOCALE, {
   minimumFractionDigits: 1,
@@ -368,7 +357,7 @@ export function characterCount(text: string): number {
  * @example
  * truncate('The quick brown fox', 10); // 'The quick…'
  */
-export function truncate(text: string, limit: number): string {
+export function clip(text: string, limit: number): string {
   if (characterCount(text) <= limit) {
     return text;
   }

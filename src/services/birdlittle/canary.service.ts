@@ -68,7 +68,7 @@ export default class CanaryService {
     runId: number,
     orgName: string,
     repoName: string,
-    approvalState: 'approved' | 'rejected',
+    approvalState: boolean,
   ) {
     const octokit = this.octokitFn(installationId);
 

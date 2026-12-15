@@ -17,7 +17,7 @@ export interface WebhookHandler {
 const WebhookConfigToken = Symbol('WebhookConfig');
 export { WebhookConfigToken as WebhookConfig };
 export interface WebhookConfig {
-  webhookSecret: string;
+  webhookSecret: Buffer;
 }
 
 const WebhookModuleOptionsToken = Symbol('WebhookModuleOptions');
